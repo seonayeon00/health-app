@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>디지털 디톡스 앱</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+        <div class="header">
+            <div class="leaf-icon">🌿</div>
+            <h1>디지털 디톡스</h1>
+            <p class="subtitle">잠시 화면에서 눈을 떼고, 일상을 느껴보세요.</p>
+        </div>
+
+        <div class="mission-box" id="mission-box">
+            <p id="mission-text">아래 버튼을 눌러 첫 번째 미션을 시작해보세요!</p>
+        </div>
+
+        <div class="button-group">
+            <button id="next-btn" class="btn primary-btn">
+                <span class="btn-icon">↻</span> 새 미션 받기
+            </button>
+            <button id="complete-btn" class="btn success-btn" disabled>
+                <span class="btn-icon">✓</span> 미션 완료!
+            </button>
+        </div>
+
+        <div class="counter-box">
+            <span class="trophy">🏅</span>
+            <span>오늘 성공한 미션: <strong id="count-num">0</strong>개</span>
+            <button id="reset-btn" class="reset-btn" title="초기화">↺</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        이 앱은 생활습관 참고용입니다.
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
